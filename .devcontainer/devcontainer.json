@@ -9,7 +9,7 @@
     "ghcr.io/devcontainers/features/docker-in-docker:2": {}
   },
   "hostRequirements": {
-    "cpus": 4
+    "cpus": 2
   },
   "postCreateCommand": "sudo apt-get update && sudo apt-get install -y bubblewrap gpg && npm i -g @future-agi/omega && curl -fsSL https://raw.githubusercontent.com/tirioncode/tirion/main/install.sh | sh"
 }
