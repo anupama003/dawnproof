@@ -2,14 +2,13 @@
   "name": "dawnproof",
   "image": "mcr.microsoft.com/devcontainers/javascript-node:24",
   "features": {
-    "ghcr.io/devcontainers/features/python:1": {
-      "version": "3.11"
-    },
     "ghcr.io/devcontainers/features/github-cli:1": {},
-    "ghcr.io/devcontainers/features/docker-in-docker:2": { "moby": false }
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+      "moby": false
+    }
   },
   "hostRequirements": {
     "cpus": 2
   },
-  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y bubblewrap gpg && npm i -g @future-agi/omega && curl -fsSL https://raw.githubusercontent.com/tirioncode/tirion/main/install.sh | sh"
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y bubblewrap gpg python3-venv python3-pip && npm i -g @future-agi/omega && curl -fsSL https://raw.githubusercontent.com/tirioncode/tirion/main/install.sh | sh"
 }
